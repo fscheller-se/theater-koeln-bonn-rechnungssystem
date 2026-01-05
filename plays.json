@@ -1,0 +1,27 @@
+{
+  "hamlet": {
+    "name": "Hamlet",
+    "type": "tragedy",
+    "provider": "Shakespeare Classics Ltd"
+  },
+  "as-like": {
+    "name": "As You Like It",
+    "type": "comedy",
+    "provider": "Shakespeare Classics Ltd"
+  },
+  "othello": {
+    "name": "Othello",
+    "type": "tragedy",
+    "provider": "Shakespeare Classics Ltd"
+  },
+  "faust": {
+    "name": "Faust",
+    "type": "tragedy",
+    "provider": "Goethe Productions"
+  },
+  "der-besuch": {
+    "name": "Der Besuch der alten Dame",
+    "type": "comedy",
+    "provider": "Duerrenmatt Agency"
+  }
+}

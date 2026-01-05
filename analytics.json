@@ -1,0 +1,18 @@
+{
+    "totalPayments": 8911000,
+    "totalCredits": 3439,
+    "performancesCount": 133,
+    "theatersServed": 57,
+    "popularPlays": {
+        "hamlet": 38,
+        "as-like": 38,
+        "othello": 19,
+        "faust": 19,
+        "der-besuch": 19
+    },
+    "providerPayments": {
+        "Shakespeare Classics Ltd": 5947000,
+        "Goethe Productions": 1710000,
+        "Duerrenmatt Agency": 1254000
+    }
+}

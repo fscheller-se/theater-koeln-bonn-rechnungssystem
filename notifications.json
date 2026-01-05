@@ -1,0 +1,92 @@
+[
+    {
+        "timestamp": "2025-12-18T14:28:31.539Z",
+        "theater": "Theater Bonn",
+        "message": "Payment statement for Theater Bonn (October 2025). Total owed to providers: €1730.00, Loyalty credits: 47"
+    },
+    {
+        "timestamp": "2025-12-18T14:28:31.545Z",
+        "theater": "Landestheater Köln",
+        "message": "Payment statement for Landestheater Köln (October 2025). Total owed to providers: €1560.00, Loyalty credits: 74"
+    },
+    {
+        "timestamp": "2025-12-18T14:28:31.547Z",
+        "theater": "Theater am Dom",
+        "message": "Payment statement for Theater am Dom (October 2025). Total owed to providers: €1400.00, Loyalty credits: 60"
+    },
+    {
+        "timestamp": "2025-12-19T12:54:55.431Z",
+        "theater": "Theater Bonn",
+        "message": "Payment statement for Theater Bonn (October 2025). Total owed to providers: €1730.00, Loyalty credits: 47"
+    },
+    {
+        "timestamp": "2025-12-19T12:54:55.435Z",
+        "theater": "Landestheater Köln",
+        "message": "Payment statement for Landestheater Köln (October 2025). Total owed to providers: €1560.00, Loyalty credits: 74"
+    },
+    {
+        "timestamp": "2025-12-19T12:54:55.436Z",
+        "theater": "Theater am Dom",
+        "message": "Payment statement for Theater am Dom (October 2025). Total owed to providers: €1400.00, Loyalty credits: 60"
+    },
+    {
+        "timestamp": "2026-01-05T08:24:50.745Z",
+        "theater": "Theater Bonn",
+        "message": "Payment statement for Theater Bonn (October 2025). Total owed to providers: €1730.00, Loyalty credits: 47"
+    },
+    {
+        "timestamp": "2026-01-05T08:24:50.754Z",
+        "theater": "Landestheater Köln",
+        "message": "Payment statement for Landestheater Köln (October 2025). Total owed to providers: €1560.00, Loyalty credits: 74"
+    },
+    {
+        "timestamp": "2026-01-05T08:24:50.757Z",
+        "theater": "Theater am Dom",
+        "message": "Payment statement for Theater am Dom (October 2025). Total owed to providers: €1400.00, Loyalty credits: 60"
+    },
+    {
+        "timestamp": "2026-01-05T08:38:21.893Z",
+        "theater": "Theater Bonn",
+        "message": "Payment statement for Theater Bonn (October 2025). Total owed to providers: €1730.00, Loyalty credits: 47"
+    },
+    {
+        "timestamp": "2026-01-05T08:38:21.904Z",
+        "theater": "Landestheater Köln",
+        "message": "Payment statement for Landestheater Köln (October 2025). Total owed to providers: €1560.00, Loyalty credits: 74"
+    },
+    {
+        "timestamp": "2026-01-05T08:38:21.906Z",
+        "theater": "Theater am Dom",
+        "message": "Payment statement for Theater am Dom (October 2025). Total owed to providers: €1400.00, Loyalty credits: 60"
+    },
+    {
+        "timestamp": "2026-01-05T13:06:30.150Z",
+        "theater": "Theater Bonn",
+        "message": "Payment statement for Theater Bonn (October 2025). Total owed to providers: €1730.00, Loyalty credits: 47"
+    },
+    {
+        "timestamp": "2026-01-05T13:06:30.159Z",
+        "theater": "Landestheater Köln",
+        "message": "Payment statement for Landestheater Köln (October 2025). Total owed to providers: €1560.00, Loyalty credits: 74"
+    },
+    {
+        "timestamp": "2026-01-05T13:06:30.165Z",
+        "theater": "Theater am Dom",
+        "message": "Payment statement for Theater am Dom (October 2025). Total owed to providers: €1400.00, Loyalty credits: 60"
+    },
+    {
+        "timestamp": "2026-01-05T13:07:15.681Z",
+        "theater": "Theater Bonn",
+        "message": "Payment statement for Theater Bonn (October 2025). Total owed to providers: €1730.00, Loyalty credits: 47"
+    },
+    {
+        "timestamp": "2026-01-05T13:07:15.686Z",
+        "theater": "Landestheater Köln",
+        "message": "Payment statement for Landestheater Köln (October 2025). Total owed to providers: €1560.00, Loyalty credits: 74"
+    },
+    {
+        "timestamp": "2026-01-05T13:07:15.692Z",
+        "theater": "Theater am Dom",
+        "message": "Payment statement for Theater am Dom (October 2025). Total owed to providers: €1400.00, Loyalty credits: 60"
+    }
+]

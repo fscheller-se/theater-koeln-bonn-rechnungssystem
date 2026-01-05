@@ -1,0 +1,14 @@
+{
+  "corporate": {
+    "discount": 0.1,
+    "description": "10% discount for corporate customers"
+  },
+  "premium": {
+    "discount": 0.15,
+    "description": "15% discount for premium customers"
+  },
+  "regular": {
+    "discount": 0.05,
+    "description": "5% discount for regular customers"
+  }
+}

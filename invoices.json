@@ -1,0 +1,55 @@
+[
+  {
+    "theater": "Theater Bonn",
+    "month": "October 2025",
+    "performances": [
+      {
+        "playID": "hamlet",
+        "audience": 55,
+        "showDate": "2025-10-15"
+      },
+      {
+        "playID": "as-like",
+        "audience": 35,
+        "showDate": "2025-10-18"
+      },
+      {
+        "playID": "othello",
+        "audience": 40,
+        "showDate": "2025-10-22"
+      }
+    ]
+  },
+  {
+    "theater": "Landestheater Köln",
+    "month": "October 2025",
+    "performances": [
+      {
+        "playID": "faust",
+        "audience": 80,
+        "showDate": "2025-10-10"
+      },
+      {
+        "playID": "der-besuch",
+        "audience": 45,
+        "showDate": "2025-10-20"
+      }
+    ]
+  },
+  {
+    "theater": "Theater am Dom",
+    "month": "October 2025",
+    "performances": [
+      {
+        "playID": "hamlet",
+        "audience": 60,
+        "showDate": "2025-10-12"
+      },
+      {
+        "playID": "as-like",
+        "audience": 50,
+        "showDate": "2025-10-25"
+      }
+    ]
+  }
+]
